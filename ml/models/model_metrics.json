@@ -1,0 +1,121 @@
+{
+  "version_tag": "AgroVision-CNN-v1.0",
+  "architecture": "MobileNetV3-Small-Pathology",
+  "num_classes": 9,
+  "accuracy": 55.56,
+  "precision": 42.59,
+  "recall": 55.56,
+  "f1_score": 44.18,
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "class_names": [
+    "Pepper___Bacterial_Spot",
+    "Pepper___Healthy",
+    "Potato___Early_Blight",
+    "Potato___Healthy",
+    "Potato___Late_Blight",
+    "Tomato___Early_Blight",
+    "Tomato___Healthy",
+    "Tomato___Late_Blight",
+    "Tomato___Yellow_Leaf_Curl_Virus"
+  ]
+}

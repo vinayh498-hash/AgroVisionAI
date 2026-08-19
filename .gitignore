@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+agrovision.db
+uploads/
+frontend/node_modules/
+frontend/dist/
+.env
+.DS_Store
+
+pyenv/
+.git_backup/
+.git_backup2/
